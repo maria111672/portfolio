@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/maria_adams_portfolio.html"
+    }
+  ]
+}
