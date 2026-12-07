@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Maria Adams — Full Stack Developer</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          },
+          colors: {
+            maroon: {
+              bg: '#F3F2F3',
+              surface: '#E7E5E7',
+              border: '#CFCBCE',
+              ink: '#171618',
+              muted: '#4B494E',
+              accent: '#5C1D2E',
+              accentHover: '#461421',
+              tint: '#F7ECEF',
+            }
+          }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="bg-[#F3F2F3] text-[#171618] font-sans antialiased selection:bg-[#5C1D2E] selection:text-[#F3F2F3]">
+
+  <!-- Minimal Top Navigation -->
+  <header class="sticky top-0 z-30 bg-[#F3F2F3]/95 backdrop-blur-sm border-b border-[#CFCBCE]">
+    <div class="max-w-[880px] mx-auto px-5 sm:px-8 h-16 flex items-center justify-between gap-4">
+      <a href="#top" class="font-semibold text-base tracking-tight text-[#171618] hover:text-[#5C1D2E] transition-colors duration-150">
+        Maria Adams
+      </a>
+      <nav aria-label="Primary Navigation" class="flex items-center gap-5 sm:gap-7 font-mono text-xs sm:text-[13px] text-[#4B494E]">
+        <a href="#projects" class="hover:text-[#5C1D2E] transition-colors duration-150 py-1">Projects</a>
+        <a href="#stack" class="hover:text-[#5C1D2E] transition-colors duration-150 py-1">Stack</a>
+        <a href="#experience" class="hover:text-[#5C1D2E] transition-colors duration-150 py-1">Experience</a>
+        <a href="#contact" class="hover:text-[#5C1D2E] transition-colors duration-150 py-1">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="max-w-[880px] mx-auto px-5 sm:px-8">
+
+    <!-- 1. Hero Section -->
+    <section class="pt-16 pb-16 sm:pt-24 sm:pb-20 border-b border-[#CFCBCE]">
+      <h1 class="text-4xl sm:text-5xl font-bold tracking-tight text-[#171618] leading-[1.12]">
+        Maria Adams
+      </h1>
+      <p class="mt-3 text-lg sm:text-xl font-medium text-[#4B494E]">
+        Full Stack Developer &mdash; Affiliate Marketing &amp; Digital Opportunity Advocacy
+      </p>
+
+      <p class="mt-6 text-base sm:text-[17px] leading-[1.7] text-[#171618] max-w-[65ch]">
+        Full Stack and Software Developer with hands-on experience across Go, Python, JavaScript (ES6+), TypeScript, React, Node.js, and Express, alongside affiliate marketing and digital opportunity advocacy. Passionate about building practical digital products, high-performance interfaces, and tools that support online learning and earning opportunities.
+      </p>
+
+      <!-- Primary Actions -->
+      <div class="mt-8 flex flex-wrap items-center gap-3.5">
+        <a href="#projects"
+           class="inline-flex items-center justify-center px-5 py-3 rounded-md bg-[#5C1D2E] text-[#F3F2F3] text-sm font-medium hover:bg-[#461421] transition-colors duration-150">
+          View Projects
+        </a>
+        <a href="#contact"
+           class="inline-flex items-center justify-center px-5 py-3 rounded-md bg-transparent text-[#171618] border border-[#CFCBCE] text-sm font-medium hover:bg-[#E7E5E7] transition-colors duration-150">
+          Get in Touch
+        </a>
+      </div>
+
+      <!-- Direct Links Row -->
+      <div class="mt-9 pt-6 border-t border-[#CFCBCE] flex flex-wrap items-center gap-x-6 gap-y-3 font-mono text-xs sm:text-[13px] text-[#4B494E]">
+        <a href="https://github.com/maria111672" target="_blank" rel="noopener noreferrer"
+           class="hover:text-[#5C1D2E] hover:underline underline-offset-4 transition-colors duration-150">
+          GitHub ↗
+        </a>
+        <a href="https://www.linkedin.com/in/maria-a-b4bb76453" target="_blank" rel="noopener noreferrer"
+           class="hover:text-[#5C1D2E] hover:underline underline-offset-4 transition-colors duration-150">
+          LinkedIn ↗
+        </a>
+        <a href="mailto:princessmaria212007@gmail.com"
+           class="hover:text-[#5C1D2E] hover:underline underline-offset-4 transition-colors duration-150">
+          Email ↗
+        </a>
+        <a href="https://copywritinglab.selar.com" target="_blank" rel="noopener noreferrer"
+           class="hover:text-[#5C1D2E] hover:underline underline-offset-4 transition-colors duration-150">
+          Affiliate Storefront &mdash; copywritinglab.selar.com ↗
+        </a>
+      </div>
+    </section>
+
+    <!-- 2. Selected Projects (#projects) -->
+    <section id="projects" class="py-16 sm:py-20 border-b border-[#CFCBCE] scroll-mt-16">
+      <div class="flex items-baseline justify-between mb-8">
+        <h2 class="text-2xl font-semibold tracking-tight text-[#171618]">Selected Projects</h2>
+        <span class="font-mono text-xs text-[#4B494E]">01 &mdash; 02</span>
+      </div>
+
+      <div class="border-t border-[#CFCBCE]">
+        <!-- Project 01 -->
+        <article class="py-7 sm:py-8 px-3 -mx-3 border-b border-[#CFCBCE] hover:bg-[#E7E5E7]/80 transition-colors duration-150 rounded-sm">
+          <div class="grid grid-cols-1 md:grid-cols-12 gap-4 md:gap-8 items-baseline">
+            <div class="md:col-span-4">
+              <div class="font-mono text-xs text-[#5C1D2E]">01</div>
+              <h3 class="mt-1 text-lg font-semibold text-[#171618]">Personal Budget Tracker</h3>
+            </div>
+            <div class="md:col-span-8 space-y-2.5">
+              <p class="text-[15px] sm:text-base leading-[1.65] text-[#171618] max-w-[65ch]">
+                An application that helps you manage your income, expenses, and budgets.
+              </p>
+              <div class="font-mono text-xs text-[#4B494E]">
+                Income, Expense &amp; Budget Management
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 02 -->
+        <article class="py-7 sm:py-8 px-3 -mx-3 border-b border-[#CFCBCE] hover:bg-[#E7E5E7]/80 transition-colors duration-150 rounded-sm">
+          <div class="grid grid-cols-1 md:grid-cols-12 gap-4 md:gap-8 items-baseline">
+            <div class="md:col-span-4">
+              <div class="font-mono text-xs text-[#5C1D2E]">02</div>
+              <h3 class="mt-1 text-lg font-semibold text-[#171618]">Shopam</h3>
+            </div>
+            <div class="md:col-span-8 space-y-2.5">
+              <p class="text-[15px] sm:text-base leading-[1.65] text-[#171618] max-w-[65ch]">
+                A website that makes shopping in Abuja easier for people who cannot go to the market themselves, allowing them to use the site to check and order items while we source and deliver them.
+              </p>
+              <div class="font-mono text-xs text-[#4B494E]">
+                Market Sourcing &amp; Delivery &middot; Abuja
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 3. Tech Stack & Capabilities (#stack) -->
+    <section id="stack" class="py-16 sm:py-20 border-b border-[#CFCBCE] scroll-mt-16">
+      <div class="mb-8">
+        <h2 class="text-2xl font-semibold tracking-tight text-[#171618]">Tech Stack &amp; Capabilities</h2>
+      </div>
+
+      <dl class="border-t border-[#CFCBCE] divide-y divide-[#CFCBCE]">
+        <div class="py-5 px-3 -mx-3 grid grid-cols-1 md:grid-cols-12 gap-2 md:gap-8 items-baseline hover:bg-[#E7E5E7]/70 transition-colors duration-150">
+          <dt class="md:col-span-4 font-mono text-xs sm:text-[13px] font-medium text-[#4B494E]">
+            Frontend &amp; Web Development
+          </dt>
+          <dd class="md:col-span-8 text-[15px] leading-[1.65] text-[#171618]">
+            JavaScript (ES6+), TypeScript, React, HTML5, CSS3, Tailwind CSS, full-stack fundamentals, web development
+          </dd>
+        </div>
+
+        <div class="py-5 px-3 -mx-3 grid grid-cols-1 md:grid-cols-12 gap-2 md:gap-8 items-baseline hover:bg-[#E7E5E7]/70 transition-colors duration-150">
+          <dt class="md:col-span-4 font-mono text-xs sm:text-[13px] font-medium text-[#4B494E]">
+            Backend &amp; APIs
+          </dt>
+          <dd class="md:col-span-8 text-[15px] leading-[1.65] text-[#171618]">
+            Python, Go, FastAPI, Node.js, Express, RESTful APIs, Database Management
+          </dd>
+        </div>
+
+        <div class="py-5 px-3 -mx-3 grid grid-cols-1 md:grid-cols-12 gap-2 md:gap-8 items-baseline hover:bg-[#E7E5E7]/70 transition-colors duration-150">
+          <dt class="md:col-span-4 font-mono text-xs sm:text-[13px] font-medium text-[#4B494E]">
+            Tools &amp; Platforms
+          </dt>
+          <dd class="md:col-span-8 text-[15px] leading-[1.65] text-[#171618]">
+            Git, GitHub, VS Code, Webpack, Vite, Postman
+          </dd>
+        </div>
+
+        <div class="py-5 px-3 -mx-3 grid grid-cols-1 md:grid-cols-12 gap-2 md:gap-8 items-baseline hover:bg-[#E7E5E7]/70 transition-colors duration-150">
+          <dt class="md:col-span-4 font-mono text-xs sm:text-[13px] font-medium text-[#4B494E]">
+            Marketing &amp; Growth
+          </dt>
+          <dd class="md:col-span-8 text-[15px] leading-[1.65] text-[#171618]">
+            Affiliate marketing, copywriting basics, social media promotion, digital opportunity promotion
+          </dd>
+        </div>
+
+        <div class="py-5 px-3 -mx-3 grid grid-cols-1 md:grid-cols-12 gap-2 md:gap-8 items-baseline hover:bg-[#E7E5E7]/70 transition-colors duration-150">
+          <dt class="md:col-span-4 font-mono text-xs sm:text-[13px] font-medium text-[#4B494E]">
+            Soft Skills
+          </dt>
+          <dd class="md:col-span-8 text-[15px] leading-[1.65] text-[#171618]">
+            Agile Methodology, Cross-functional Collaboration, Problem-Solving, Technical Communication, Community Support
+          </dd>
+        </div>
+      </dl>
+    </section>
+
+    <!-- 4. Experience, Education & Certification (#experience) -->
+    <section id="experience" class="py-16 sm:py-20 border-b border-[#CFCBCE] scroll-mt-16 space-y-14">
+
+      <!-- Experience -->
+      <div>
+        <h2 class="text-2xl font-semibold tracking-tight text-[#171618] mb-8">Experience</h2>
+        <div class="border-t border-[#CFCBCE] divide-y divide-[#CFCBCE]">
+
+          <!-- Experience 1 -->
+          <div class="py-7 grid grid-cols-1 md:grid-cols-12 gap-3 md:gap-8 items-baseline">
+            <div class="md:col-span-4 font-mono text-xs sm:text-[13px] text-[#4B494E]">
+              <span class="px-1.5 py-0.5 bg-[#F7ECEF] border border-[#CFCBCE] rounded text-[#5C1D2E]">[Start Date]</span> &ndash; 2nd February, 2026
+            </div>
+            <div class="md:col-span-8">
+              <h3 class="text-base sm:text-lg font-semibold text-[#171618]">
+                Learn2Earn NG <span class="font-normal text-[#4B494E]">&mdash; Software Developer</span>
+              </h3>
+              <ul class="mt-3 space-y-2 text-[15px] leading-[1.65] text-[#171618] list-disc pl-4 marker:text-[#5C1D2E] max-w-[65ch]">
+                <li>Develop and maintain software features using Go, Python, and JavaScript.</li>
+                <li>Collaborate with the team to build tools that support online earning and learning.</li>
+                <li>Contribute to product improvements and technical problem-solving.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Experience 2 -->
+          <div class="py-7 grid grid-cols-1 md:grid-cols-12 gap-3 md:gap-8 items-baseline">
+            <div class="md:col-span-4 font-mono text-xs sm:text-[13px] text-[#4B494E]">
+              <span class="px-1.5 py-0.5 bg-[#F7ECEF] border border-[#CFCBCE] rounded text-[#5C1D2E]">[Start Date]</span> &ndash; Present
+            </div>
+            <div class="md:col-span-8">
+              <h3 class="text-base sm:text-lg font-semibold text-[#171618]">
+                Self-Employed <span class="font-normal text-[#4B494E]">&mdash; Affiliate Marketer</span>
+              </h3>
+              <ul class="mt-3 space-y-2 text-[15px] leading-[1.65] text-[#171618] list-disc pl-4 marker:text-[#5C1D2E] max-w-[65ch]">
+                <li>Promote digital products and online earning opportunities through affiliate channels (copywritinglab.selar.com).</li>
+                <li>Build audience engagement and drive conversions via content and referral strategies.</li>
+                <li>Help individuals discover legitimate ways to earn online.</li>
+              </ul>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Education -->
+      <div>
+        <h2 class="text-xl font-semibold tracking-tight text-[#171618] mb-6">Education</h2>
+        <div class="border-t border-b border-[#CFCBCE] py-6 grid grid-cols-1 md:grid-cols-12 gap-3 md:gap-8 items-baseline">
+          <div class="md:col-span-4 font-mono text-xs sm:text-[13px] text-[#4B494E]">
+            <span class="px-1.5 py-0.5 bg-[#F7ECEF] border border-[#CFCBCE] rounded text-[#5C1D2E]">[Start Date]</span> &ndash; September 2019 and Completed July 2025
+          </div>
+          <div class="md:col-span-8">
+            <h3 class="text-base font-semibold text-[#171618]">
+              Mater Misericordiea Secondary School
+            </h3>
+            <p class="mt-1 text-[15px] text-[#4B494E]">
+              Secondary School Certificate (WAEC/SSCE)
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Certifications -->
+      <div>
+        <h2 class="text-xl font-semibold tracking-tight text-[#171618] mb-6">Certifications</h2>
+        <div class="border-t border-b border-[#CFCBCE] py-6 grid grid-cols-1 md:grid-cols-12 gap-3 md:gap-8 items-baseline">
+          <div class="md:col-span-4 font-mono text-xs sm:text-[13px] text-[#4B494E]">
+            Issued October 22nd, 2026
+          </div>
+          <div class="md:col-span-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div>
+              <h3 class="text-base font-semibold text-[#171618]">
+                EGT Affiliate Marketing Certificate of Completion
+              </h3>
+              <p class="mt-1 text-[15px] text-[#4B494E]">
+                Copywriting Lab
+              </p>
+            </div>
+            <a href="https://drive.google.com/file/d/1wgtnN_tLzcJyj7RlPEzK3JUsRKG2_fs3/view?usp=drive_link"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="inline-flex items-center justify-center shrink-0 px-4 py-2 rounded-md border border-[#CFCBCE] bg-transparent font-mono text-xs font-medium text-[#5C1D2E] hover:bg-[#F7ECEF] transition-colors duration-150">
+              View Certificate ↗
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- 5. Contact (#contact) -->
+    <section id="contact" class="py-16 sm:py-20 scroll-mt-16">
+      <div class="mb-8">
+        <h2 class="text-2xl font-semibold tracking-tight text-[#171618]">Contact</h2>
+        <p class="mt-2 text-[15px] text-[#4B494E] max-w-[65ch]">
+          Direct contact details, developer profiles, and affiliate storefront.
+        </p>
+      </div>
+
+      <div class="border-t border-[#CFCBCE] divide-y divide-[#CFCBCE]">
+        <!-- Email Row -->
+        <div class="py-5 px-3 -mx-3 flex flex-col sm:flex-row sm:items-center justify-between gap-3 hover:bg-[#E7E5E7]/70 transition-colors duration-150">
+          <div class="flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-8">
+            <span class="font-mono text-xs text-[#4B494E] w-36 shrink-0">Email</span>
+            <a href="mailto:princessmaria212007@gmail.com"
+               class="text-[15px] font-medium text-[#171618] hover:text-[#5C1D2E] hover:underline underline-offset-4 break-all transition-colors duration-150">
+              princessmaria212007@gmail.com
+            </a>
+          </div>
+          <button type="button"
+                  data-copy="princessmaria212007@gmail.com"
+                  class="copy-btn self-start sm:self-auto px-3.5 py-1.5 rounded-md border border-[#CFCBCE] bg-transparent font-mono text-xs text-[#171618] hover:bg-[#E7E5E7] transition-colors duration-150">
+            Copy
+          </button>
+        </div>
+
+        <!-- Phone Row -->
+        <div class="py-5 px-3 -mx-3 flex flex-col sm:flex-row sm:items-center justify-between gap-3 hover:bg-[#E7E5E7]/70 transition-colors duration-150">
+          <div class="flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-8">
+            <span class="font-mono text-xs text-[#4B494E] w-36 shrink-0">Phone</span>
+            <a href="tel:+2347044905395"
+               class="text-[15px] font-medium text-[#171618] hover:text-[#5C1D2E] hover:underline underline-offset-4 transition-colors duration-150">
+              +2347044905395
+            </a>
+          </div>
+          <button type="button"
+                  data-copy="+2347044905395"
+                  class="copy-btn self-start sm:self-auto px-3.5 py-1.5 rounded-md border border-[#CFCBCE] bg-transparent font-mono text-xs text-[#171618] hover:bg-[#E7E5E7] transition-colors duration-150">
+            Copy
+          </button>
+        </div>
+
+        <!-- Profiles & Storefront Row -->
+        <div class="py-5 px-3 -mx-3 flex flex-col sm:flex-row sm:items-baseline gap-2 sm:gap-8 hover:bg-[#E7E5E7]/70 transition-colors duration-150">
+          <span class="font-mono text-xs text-[#4B494E] w-36 shrink-0">Profiles &amp; Store</span>
+          <div class="flex flex-wrap items-center gap-x-6 gap-y-2 font-mono text-xs sm:text-[13px] text-[#171618]">
+            <a href="https://github.com/maria111672" target="_blank" rel="noopener noreferrer"
+               class="hover:text-[#5C1D2E] hover:underline underline-offset-4 transition-colors duration-150">
+              github.com/maria111672 ↗
+            </a>
+            <a href="https://www.linkedin.com/in/maria-a-b4bb76453" target="_blank" rel="noopener noreferrer"
+               class="hover:text-[#5C1D2E] hover:underline underline-offset-4 transition-colors duration-150">
+              linkedin.com/in/maria-a-b4bb76453 ↗
+            </a>
+            <a href="https://copywritinglab.selar.com" target="_blank" rel="noopener noreferrer"
+               class="hover:text-[#5C1D2E] hover:underline underline-offset-4 transition-colors duration-150">
+              copywritinglab.selar.com ↗
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Minimal Footer -->
+  <footer class="border-t border-[#CFCBCE] py-8 mt-4">
+    <div class="max-w-[880px] mx-auto px-5 sm:px-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 font-mono text-xs text-[#4B494E]">
+      <span>&copy; 2026 Maria Adams. All rights reserved.</span>
+      <span>Full Stack Developer</span>
+    </div>
+  </footer>
+
+  <!-- Minimal Copy-to-Clipboard Script (iframe-safe fallback) -->
+  <script>
+    document.querySelectorAll('.copy-btn').forEach(function (button) {
+      let resetTimer = null;
+
+      button.addEventListener('click', function () {
+        const valueToCopy = button.getAttribute('data-copy');
+        if (!valueToCopy) return;
+
+        const helper = document.createElement('textarea');
+        helper.value = valueToCopy;
+        helper.setAttribute('readonly', '');
+        helper.style.position = 'fixed';
+        helper.style.opacity = '0';
+        document.body.appendChild(helper);
+        helper.select();
+
+        try {
+          document.execCommand('copy');
+          button.textContent = 'Copied';
+          button.classList.add('bg-[#5C1D2E]', 'text-[#F3F2F3]', 'border-[#5C1D2E]');
+          button.classList.remove('bg-transparent', 'text-[#171618]', 'border-[#CFCBCE]');
+
+          clearTimeout(resetTimer);
+          resetTimer = setTimeout(function () {
+            button.textContent = 'Copy';
+            button.classList.remove('bg-[#5C1D2E]', 'text-[#F3F2F3]', 'border-[#5C1D2E]');
+            button.classList.add('bg-transparent', 'text-[#171618]', 'border-[#CFCBCE]');
+          }, 2000);
+        } catch (err) {
+          button.textContent = 'Failed';
+        } finally {
+          document.body.removeChild(helper);
+        }
+      });
+    });
+  </script>
+</body>
+</html>
